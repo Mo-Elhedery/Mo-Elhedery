@@ -4,6 +4,8 @@ Full stack web developer in Giza, Egypt. I build websites end to end: the interf
 
 Three years of experience, sixteen projects live in production.
 
+In December 2026 I placed 7th in the ICPC FU Community qualification contest at Fayoum University.
+
 **Portfolio: [elhedery.com](https://elhedery.com)** · [Email](mailto:mo.sayed.elhedery@gmail.com) · [WhatsApp](https://wa.me/201007407519)
 
 ## Selected work
