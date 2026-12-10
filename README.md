@@ -1,16 +1,36 @@
-## Hi there 👋
+# Mohamed Elhedery
 
-<!--
-**Mo-Elhedery/Mo-Elhedery** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack web developer in Giza, Egypt. I build websites end to end: the interface people use, the backend that runs it, and the database behind both.
 
-Here are some ideas to get you started:
+Three years of experience, sixteen projects live in production.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Portfolio: [elhedery.com](https://elhedery.com)** · [Email](mailto:mo.sayed.elhedery@gmail.com) · [WhatsApp](https://wa.me/201007407519)
+
+## Selected work
+
+| Project | Type | Live |
+| --- | --- | --- |
+| Ghorza | Website | [View](https://ghorzaa.com) |
+| Pares AZ | Website | [View](https://pares-a-z.com) |
+| Al Saei | Website | [View](https://alsaei.rf.gd) |
+| Cottonel — Badrashen | QR / web system | [View](https://zix.rf.gd/personal/cottonel/badrashen.php) |
+| Kemet | QR / web system | [View](https://zix.rf.gd/personal/kemet/) |
+| Younes | QR / web system | [View](https://zix.rf.gd/review/QR1.php) |
+| Be Fit Center | QR / web system | [View](https://zix.rf.gd/special/zix/QR2.php) |
+| ABS Course | QR / web system | [View](https://zix.rf.gd/special/course/?i=1) |
+
+The rest are on [elhedery.com](https://elhedery.com) under Projects.
+
+## Tools
+
+HTML5 · CSS3 · JavaScript · PHP · SQL · C++ · Tailwind CSS · Bootstrap
+
+## What I work on
+
+Custom PHP applications, QR ordering and menu systems for cafés and restaurants, business websites, and the databases behind them.
+
+## Contact
+
+- Email: [mo.sayed.elhedery@gmail.com](mailto:mo.sayed.elhedery@gmail.com)
+- WhatsApp: [+20 100 740 7519](https://wa.me/201007407519)
+- Portfolio: [elhedery.com](https://elhedery.com)
