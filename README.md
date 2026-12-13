@@ -14,11 +14,18 @@ Turns a pasted Messenger order into a printed invoice and a ready Excel sheet, w
 
 [Repository](https://github.com/Mo-Elhedery/fatora-ai) · [Case study](https://elhedery.com/work/fatora-ai/)
 
+## Orix
+
+QR menu and ordering system for restaurants. The customer scans the code on the table, orders from their own phone, and the order prints in the kitchen. PHP, MySQL, QR ordering and WhatsApp reports. One installation runs several branches, each with its own menu, staff and orders, and the owner gets a daily and weekly report on WhatsApp.
+
+[Repository](https://github.com/Mo-Elhedery/orix) · [Case study](https://elhedery.com/work/orix/)
+
 ## Selected work
 
 | Project | Type | Live |
 | --- | --- | --- |
 | FatoraAI | Invoicing system | [Case study](https://elhedery.com/work/fatora-ai/) |
+| Orix | QR menu and ordering | [Case study](https://elhedery.com/work/orix/) |
 | Ghorza | Website | [View](https://ghorzaa.com) |
 | Pares AZ | Website | [View](https://pares-a-z.com) |
 | Al Saei | Website | [View](https://alsaei.rf.gd) |
