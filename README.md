@@ -8,10 +8,17 @@ In December 2026 I placed 7th in the ICPC FU Community qualification contest at 
 
 **Portfolio: [elhedery.com](https://elhedery.com)** · [Email](mailto:mo.sayed.elhedery@gmail.com) · [WhatsApp](https://wa.me/201007407519)
 
+## FatoraAI
+
+Turns a pasted Messenger order into a printed invoice and a ready Excel sheet, with nobody retyping anything. PHP, MySQL, WhatsApp and AI parsing. Runs more than eight companies on the same installation, each with its own invoices and users.
+
+[Repository](https://github.com/Mo-Elhedery/fatora-ai) · [Case study](https://elhedery.com/work/fatora-ai/)
+
 ## Selected work
 
 | Project | Type | Live |
 | --- | --- | --- |
+| FatoraAI | Invoicing system | [Case study](https://elhedery.com/work/fatora-ai/) |
 | Ghorza | Website | [View](https://ghorzaa.com) |
 | Pares AZ | Website | [View](https://pares-a-z.com) |
 | Al Saei | Website | [View](https://alsaei.rf.gd) |
