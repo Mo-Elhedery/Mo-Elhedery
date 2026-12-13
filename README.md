@@ -2,7 +2,7 @@
 
 Full stack web developer in Giza, Egypt. I build websites end to end: the interface people use, the backend that runs it, and the database behind both.
 
-Three years of experience, sixteen projects live in production.
+Three years of experience.
 
 In December 2026 I placed 7th in the ICPC FU Community qualification contest at Fayoum University.
 
