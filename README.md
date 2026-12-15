@@ -24,7 +24,7 @@ QR menu and ordering system for restaurants. The customer scans the code on the 
 
 An Arabic web app for a group of friends or family to keep up with their daily religious duties together. One shared weekly table, split into the five prayers, daily sunnah and Friday sunnah: tapping a cell when you finish a work scores points that fall as the day passes, and the week ends with a ranking. It also shows the day's prayer times with a countdown to the next prayer and the qibla direction, prints an A4 sheet of the week, and invites friends by link with join requests the owner approves.
 
-[Live app](https://sohba.rf.gd/) · [Repository](https://github.com/Mo-Elhedery/sohba) · [Details](https://github.com/Mo-Elhedery/sohba#what-it-does)
+[Live app](https://sohba.rf.gd/) · [Repository](https://github.com/Mo-Elhedery/sohba) · [Details](https://github.com/Mo-Elhedery/sohba#what-it-does)  
 Free, installs from the browser, works offline, and syncs when the connection returns
 
 ## Selected work
