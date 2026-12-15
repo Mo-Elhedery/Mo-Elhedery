@@ -26,6 +26,12 @@ An Arabic web app for a group of friends or family to keep up with their daily r
 
 [Live app](https://sohba.rf.gd/) · Free, installs from the browser, works offline, and syncs when the connection returns
 
+## New Fashion
+
+One PHP and MySQL system that runs several live knitwear stores. Each store keeps its own catalogue, orders and customers, kept apart by a store slug. The storefront covers the cart, orders and order tracking; the dashboard covers products, stock, orders, abandoned carts, invoices and printing. An importer takes a pasted list of outside orders and prints them, and Meta Pixel events run through a server-side Conversions API with hashed customer data.
+
+[Live store](https://new-fashion-brand.com)
+
 ## Selected work
 
 | Project | Type | Live |
