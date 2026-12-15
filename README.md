@@ -24,24 +24,6 @@ An Arabic web app for a group of friends or family to keep up with their daily r
 
 [Live app](https://sohba.rf.gd/)
 
-## Selected work
-
-| Project | Type | Live |
-| --- | --- | --- |
-| FatoraAI | Invoicing system | [Case study](https://elhedery.com/work/fatora-ai/) |
-| Orix | QR menu and ordering | [Case study](https://elhedery.com/work/orix/) |
-| Sohba | Accountability app | [View](https://sohba.rf.gd/) |
-| Ghorza | Website | [View](https://ghorzaa.com) |
-| Pares AZ | Website | [View](https://pares-a-z.com) |
-| Al Saei | Website | [View](https://alsaei.rf.gd) |
-| Cottonel — Badrashen | QR / web system | [View](https://zix.rf.gd/personal/cottonel/badrashen.php) |
-| Kemet | QR / web system | [View](https://zix.rf.gd/personal/kemet/) |
-| Younes | QR / web system | [View](https://zix.rf.gd/review/QR1.php) |
-| Be Fit Center | QR / web system | [View](https://zix.rf.gd/special/zix/QR2.php) |
-| ABS Course | QR / web system | [View](https://zix.rf.gd/special/course/?i=1) |
-
-The rest are on [elhedery.com](https://elhedery.com) under Projects.
-
 ## Tools
 
 HTML5 · CSS3 · JavaScript · PHP · SQL · C++ · Tailwind CSS · Bootstrap
