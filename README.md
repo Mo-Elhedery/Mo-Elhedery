@@ -22,9 +22,18 @@ QR menu and ordering system for restaurants. The customer scans the code on the 
 
 ![Sohba: the shared weekly table with the five prayers and the daily sunnah](https://elhedery.com/assets/work/sohba.png)
 
-An Arabic web app for a group of friends or family to keep up with their daily religious duties together. One shared weekly table, split into the five prayers, daily sunnah and Friday sunnah: tapping a cell when you finish a work scores points that fall as the day passes, and the week ends with a ranking. It also shows the day's prayer times with a countdown to the next prayer and the qibla direction, prints an A4 sheet of the week, and invites friends by link with join requests the owner approves. It installs from the browser, works offline and syncs when the connection returns.
+An Arabic web app for a group of friends or family to keep up with their daily religious duties together. One shared weekly table, split into the five prayers, daily sunnah and Friday sunnah: tapping a cell when you finish a work scores points that fall as the day passes, and the week ends with a ranking. It also shows the day's prayer times with a countdown to the next prayer and the qibla direction, prints an A4 sheet of the week, and invites friends by link with join requests the owner approves.
 
-[Live app](https://sohba.rf.gd/) · Free, installs from the browser, works offline
+[Live app](https://sohba.rf.gd/) · Free, installs from the browser, works offline, and syncs when the connection returns
+
+## Selected work
+
+| Project | Type | Live |
+| --- | --- | --- |
+| FatoraAI | Invoicing system | [Case study](https://elhedery.com/work/fatora-ai/) |
+| Orix | QR menu and ordering | [Case study](https://elhedery.com/work/orix/) |
+| Sohba | Accountability app | [View](https://sohba.rf.gd/) |
+| New Fashion | Multi-store e-commerce | [View](https://new-fashion-brand.com) |
 
 ## Tools
 
