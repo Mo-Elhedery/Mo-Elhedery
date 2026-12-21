@@ -31,6 +31,10 @@ An Arabic web app for a group of friends or family to keep up with their daily r
 [Live app](https://sohba.rf.gd/) · [Repository](https://github.com/Mo-Elhedery/sohba) · [Details](https://github.com/Mo-Elhedery/sohba#what-it-does)  
 Free, installs from the browser, works offline, and syncs when the connection returns
 
+## Stock System
+
+Accounting and stock system for a food-goods distributor, built around the invoice: sales and purchases, a cash box, a statement for every customer and supplier, and stock that moves with each invoice line. PHP, MySQL and printing from the browser.
+
 ## Selected work
 
 | Project | Type | Live |
@@ -39,6 +43,7 @@ Free, installs from the browser, works offline, and syncs when the connection re
 | Orix | QR menu and ordering | [Case study](https://elhedery.com/work/orix/) |
 | Matjar | Store system | [View](https://pares-a-z.com) |
 | Sohba | Accountability app | [View](https://sohba.rf.gd/) |
+| Stock System | Accounting and stock system | — |
 
 ## Tools
 
