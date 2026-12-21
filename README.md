@@ -35,6 +35,8 @@ Free, installs from the browser, works offline, and syncs when the connection re
 
 Accounting and stock system for a food-goods distributor, built around the invoice: sales and purchases, a cash box, a statement for every customer and supplier, and stock that moves with each invoice line. PHP, MySQL and printing from the browser.
 
+[Case study](https://elhedery.com/work/stock-system/)
+
 ## Selected work
 
 | Project | Type | Live |
@@ -43,7 +45,7 @@ Accounting and stock system for a food-goods distributor, built around the invoi
 | Orix | QR menu and ordering | [Case study](https://elhedery.com/work/orix/) |
 | Matjar | Store system | [View](https://pares-a-z.com) |
 | Sohba | Accountability app | [View](https://sohba.rf.gd/) |
-| Stock System | Accounting and stock system | — |
+| Stock System | Accounting and stock system | [Case study](https://elhedery.com/work/stock-system/) |
 
 ## Tools
 
